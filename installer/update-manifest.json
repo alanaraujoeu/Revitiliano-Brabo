@@ -1,0 +1,11 @@
+{
+    "latestVersion":  "1.1.10",
+    "minRequiredVersion":  "1.1.10",
+    "mandatory":  true,
+    "message":  "Nova versao disponivel com melhorias e correcoes importantes.",
+    "downloadUrl":  "https://github.com/alanaraujoeu/Revitiliano-Brabo/releases/latest/download/Revitiliano.Brabo-Installer.exe",
+    "packageUrl":  "https://github.com/alanaraujoeu/Revitiliano-Brabo/releases/latest/download/Revitiliano.Brabo-Payload-1.1.10-2026.zip",
+    "packageUrl2025":  "https://github.com/alanaraujoeu/Revitiliano-Brabo/releases/latest/download/Revitiliano.Brabo-Payload-1.1.10-2025.zip",
+    "packageUrl2026":  "https://github.com/alanaraujoeu/Revitiliano-Brabo/releases/latest/download/Revitiliano.Brabo-Payload-1.1.10-2026.zip",
+    "packageUrl2027":  "https://github.com/alanaraujoeu/Revitiliano-Brabo/releases/latest/download/Revitiliano.Brabo-Payload-1.1.10-2027.zip"
+}
